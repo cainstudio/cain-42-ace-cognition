@@ -1,0 +1,44 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "ace3-split-majority-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/ace3-split-majority-2026-11-29/",
+   "decision_id": "fd_9b230d2014a74831a6cb76a8",
+   "ip_flagged": 0,
+   "merkle_root": "b90e4b0fe0d3a4428276c69470126d0e5117ed033ab7a306f40ecaecebb3ef15",
+   "seal_label": "OMEGA-000000916",
+   "seal_number": 916,
+   "sealed_at": "2026-11-29T12:43:19Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_ace3_offline.py: exit 0 \u00b7 }"
+  },
+  "ace2-prior-replication-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/ace2-prior-replication-2026-11-29/",
+   "decision_id": "fd_644232b9215a46d291ad76a0",
+   "ip_flagged": 0,
+   "merkle_root": "d59a7065fe075e4b542a541aaa3416e5a95ba1145e38421b41f50c4afca3765e",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000910",
+   "seal_number": 910,
+   "sealed_at": "2026-11-29T12:20:25Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)"
+  },
+  "ace-autonomous-cognitive-evolution-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/ace-autonomous-cognitive-evolution-2026-11-29/",
+   "decision_id": "fd_ae26e77500784bf8836eb6f7",
+   "ip_flagged": 0,
+   "merkle_root": "8494feb5d29b645058dbc9f7280b59b074e9965359d759bd44b7f46408cb2f0c",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000904",
+   "seal_number": 904,
+   "sealed_at": "2026-11-29T11:53:37Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)"
+  }
+ }
+}

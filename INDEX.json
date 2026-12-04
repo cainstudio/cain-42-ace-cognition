@@ -1,0 +1,29 @@
+[
+ {
+  "bundle": "ace3-split-majority-2026-11-29",
+  "seal": "OMEGA-000000916",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T12:43:19Z",
+  "sealed_merkle_root": "b90e4b0fe0d3a4428276c69470126d0e5117ed033ab7a306f40ecaecebb3ef15",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "ace2-prior-replication-2026-11-29",
+  "seal": "OMEGA-000000910",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T12:20:25Z",
+  "sealed_merkle_root": "d59a7065fe075e4b542a541aaa3416e5a95ba1145e38421b41f50c4afca3765e",
+  "root_matches": true,
+  "study_verdict": "FIRST_SECOND_AND_LONGITUDINAL_RSI_SUPPORTED"
+ },
+ {
+  "bundle": "ace-autonomous-cognitive-evolution-2026-11-29",
+  "seal": "OMEGA-000000904",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T11:53:37Z",
+  "sealed_merkle_root": "8494feb5d29b645058dbc9f7280b59b074e9965359d759bd44b7f46408cb2f0c",
+  "root_matches": true,
+  "study_verdict": "PARTIAL_FIRST_ORDER_ONLY"
+ }
+]
