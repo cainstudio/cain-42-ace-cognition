@@ -1,0 +1,54 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 3,
+  "PASS": 3,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 3,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "ace-autonomous-cognitive-evolution-2026-11-29",
+   "seal": "OMEGA-000000904",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ace_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.24
+  },
+  {
+   "bundle": "ace2-prior-replication-2026-11-29",
+   "seal": "OMEGA-000000910",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ace_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.21
+  },
+  {
+   "bundle": "ace3-split-majority-2026-11-29",
+   "seal": "OMEGA-000000916",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_ace3_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.22
+  }
+ ]
+}
